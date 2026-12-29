@@ -35,8 +35,9 @@ export default function Nav() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'bg-navy-900/95 backdrop-blur-sm border-b border-white/5' : 'bg-transparent'
-        }`}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        scrolled ? 'bg-navy-900/95 backdrop-blur-sm border-b border-white/5' : 'bg-transparent'
+      }`}
     >
       <nav className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
         {/* Wordmark */}
@@ -73,14 +74,14 @@ export default function Nav() {
         <div className="flex items-center gap-3">
           <button
             onClick={toggleTheme}
-            className="p-2 rounded-lg text-slate-muted hover:text-white hover:bg-white/5 transition-all duration-200"
+            className="p-2 rounded-lg text-slate-muted hover:text-white hover:bg-white/5 transition-colors"
             aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
             title={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
           >
             {theme === 'dark' ? (
-              <Sun size={18} className="text-amber-400 hover:text-amber-300 transition-colors" />
+              <Sun size={18} className="text-amber-400" />
             ) : (
-              <Moon size={18} className="text-sky-600 hover:text-sky-700 transition-colors" />
+              <Moon size={18} className="text-sky-600" />
             )}
           </button>
 

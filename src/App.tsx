@@ -7,26 +7,28 @@ import Skills from './components/Skills';
 import Education from './components/Education';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
-import BackgroundOverlay from './components/BackgroundOverlay';
+
+function SectionDivider() {
+  return <div aria-hidden="true" className="w-full h-px bg-white/10" />;
+}
 
 export default function App() {
   return (
-    <div className="relative min-h-screen bg-navy-900 text-slate-text">
-      <BackgroundOverlay />
+    <div className="relative min-h-screen text-slate-text" style={{ backgroundColor: 'var(--sec-hero)' }}>
       <Nav />
-      <main className="relative z-10">
+      <main>
         <Hero />
-        <div className="w-full h-px bg-gradient-to-r from-transparent via-white/5 to-transparent" />
+        <SectionDivider />
         <About />
-        <div className="w-full h-px bg-gradient-to-r from-transparent via-white/5 to-transparent" />
+        <SectionDivider />
         <Research />
-        <div className="w-full h-px bg-gradient-to-r from-transparent via-white/5 to-transparent" />
+        <SectionDivider />
         <Projects />
-        <div className="w-full h-px bg-gradient-to-r from-transparent via-white/5 to-transparent" />
+        <SectionDivider />
         <Skills />
-        <div className="w-full h-px bg-gradient-to-r from-transparent via-white/5 to-transparent" />
+        <SectionDivider />
         <Education />
-        <div className="w-full h-px bg-gradient-to-r from-transparent via-white/5 to-transparent" />
+        <SectionDivider />
         <Contact />
       </main>
       <Footer />
